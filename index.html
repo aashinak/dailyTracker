@@ -72,8 +72,8 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--card);bor
 .range{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:18px}
 .range button{height:40px;border:1px solid var(--line);background:var(--card);border-radius:12px;font-weight:600;cursor:pointer}
 .range button.on{background:var(--acc);border-color:var(--acc);color:#fff}
-.bars{display:flex;align-items:flex-end;gap:2px;height:120px}
-.bars div{flex:1;min-width:2px;height:100%;display:flex;align-items:flex-end;background:var(--accsoft);border-radius:3px 3px 0 0}
+.bars{display:flex;align-items:flex-end;gap:1px;height:120px;overflow:hidden}
+.bars div{flex:1 1 0;min-width:0;height:100%;display:flex;align-items:flex-end;background:var(--accsoft);border-radius:3px 3px 0 0}
 .bars i{display:block;width:100%;background:var(--acc);border-radius:3px 3px 0 0}
 .axis{display:flex;justify-content:space-between;color:var(--mute);font-size:.75rem;margin-top:6px}
 .subj{display:grid;grid-template-columns:96px 1fr 76px;gap:10px;align-items:center;padding:7px 0;font-size:.9rem}
